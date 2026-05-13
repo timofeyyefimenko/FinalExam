@@ -1,0 +1,14 @@
+C:\Users\Тимофей\source\repos\TestSesion\bin\Debug\net8.0\TestSesion.exe
+C:\Users\Тимофей\source\repos\TestSesion\bin\Debug\net8.0\TestSesion.deps.json
+C:\Users\Тимофей\source\repos\TestSesion\bin\Debug\net8.0\TestSesion.runtimeconfig.json
+C:\Users\Тимофей\source\repos\TestSesion\bin\Debug\net8.0\TestSesion.dll
+C:\Users\Тимофей\source\repos\TestSesion\bin\Debug\net8.0\TestSesion.pdb
+C:\Users\Тимофей\source\repos\TestSesion\obj\Debug\net8.0\TestSesion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Тимофей\source\repos\TestSesion\obj\Debug\net8.0\TestSesion.AssemblyInfoInputs.cache
+C:\Users\Тимофей\source\repos\TestSesion\obj\Debug\net8.0\TestSesion.AssemblyInfo.cs
+C:\Users\Тимофей\source\repos\TestSesion\obj\Debug\net8.0\TestSesion.csproj.CoreCompileInputs.cache
+C:\Users\Тимофей\source\repos\TestSesion\obj\Debug\net8.0\TestSesion.dll
+C:\Users\Тимофей\source\repos\TestSesion\obj\Debug\net8.0\refint\TestSesion.dll
+C:\Users\Тимофей\source\repos\TestSesion\obj\Debug\net8.0\TestSesion.pdb
+C:\Users\Тимофей\source\repos\TestSesion\obj\Debug\net8.0\TestSesion.genruntimeconfig.cache
+C:\Users\Тимофей\source\repos\TestSesion\obj\Debug\net8.0\ref\TestSesion.dll
